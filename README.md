@@ -162,6 +162,10 @@ on a conflicting operation, then check the final schedule, serializability, and
 To demonstrate just one protocol, append `--args='strict-2pl'` or
 `--args='strict-timestamp'`.
 
+For the four scenarios in **Skenario CCM-1.pdf**, see
+[CCM demo scripts](scripts/ccm-demo/README.md). Each scenario has its own executable
+script with step-by-step output and checks for the expected results.
+
 ## Local quality checks
 
 Enable the versioned Git hooks once per clone:

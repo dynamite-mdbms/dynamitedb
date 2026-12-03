@@ -18,3 +18,10 @@ tasks.register('runDriver', JavaExec) {
     classpath = sourceSets.main.runtimeClasspath
     mainClass = 'dynamitedb.ccm.driver.ConcurrencyDriverCli'
 }
+
+tasks.register('runScenario', JavaExec) {
+    group = 'application'
+    description = 'Run one standalone CCM scenario (1-4).'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'dynamitedb.ccm.driver.CcmScenarioDemo'
+}
